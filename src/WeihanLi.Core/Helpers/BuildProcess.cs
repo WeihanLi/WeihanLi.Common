@@ -358,7 +358,7 @@ public sealed class DotNetPackageBuildProcess
                             if (projectFileLines.All(line => !line.Contains($"\"{GitHubActionsTestLoggerPackage}\"")))
                             {
                                 CommandExecutor.ExecuteCommandAndOutput(
-                                    $"dotnet package add {GitHubActionsTestLoggerPackage} --project {project}{reportArguments}"
+                                    $"dotnet package add {GitHubActionsTestLoggerPackage} --project {project}"
                                 ).EnsureSuccessExitCode();
                             }
                             CommandExecutor.ExecuteCommandAndOutput(
