@@ -345,6 +345,7 @@ public sealed class DotNetPackageBuildProcess
                     .WithDependency("build")
                     .WithExecution(() =>
                     {
+                        const string GitHubActionsTestLoggerPackage = "GitHubActionsTestLogger";
                         var disableGitHubReport = EnvHelper.BooleanVal("DISABLE_GITHUB_ACTIONS_TEST_LOGGER");
                         var enableGitHubReport =
                             string.Equals(EnvHelper.Val("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase) &&
@@ -353,6 +354,13 @@ public sealed class DotNetPackageBuildProcess
 
                         foreach (var project in options.TestProjects ?? [])
                         {
+                            var projectFileLines = File.ReadAllLines(project);
+                            if (projectFileLines.All(line => !line.Contains($"\"{GitHubActionsTestLoggerPackage}\"")))
+                            {
+                                CommandExecutor.ExecuteCommandAndOutput(
+                                    $"dotnet package add {GitHubActionsTestLoggerPackage} --project {project}"
+                                ).EnsureSuccessExitCode();
+                            }
                             CommandExecutor.ExecuteCommandAndOutput(
                                 $"dotnet run --project {project}{reportArguments}"
                                 ).EnsureSuccessExitCode();
