@@ -3,6 +3,8 @@
 
 #:project ./src/WeihanLi.Core/WeihanLi.Core.csproj
 
+using System;
+using System.Collections.Generic;
 using WeihanLi.Common.Helpers;
 
 var solutionPath = "./WeihanLi.Common.slnx";
