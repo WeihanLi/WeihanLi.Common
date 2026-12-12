@@ -33,3 +33,13 @@ jobs:
       run: dotnet --info
     - name: build
       run: dotnet build.cs
+      env:
+        COLLECT_COVERAGE: ${{ matrix.os == 'ubuntu-latest' }}
+    - name: Upload coverage report
+      if: always() && matrix.os == 'ubuntu-latest'
+      uses: actions/upload-artifact@v4
+      with:
+        name: code-coverage
+        path: '**/coverage.cobertura.xml'
+        if-no-files-found: warn
+        retention-days: 14
