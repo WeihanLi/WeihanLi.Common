@@ -61,7 +61,7 @@ await DotNetPackageBuildProcess
                     arguments += " -- " + string.Join(' ', testArguments);
                 }
 
-                var exitCode = await CommandExecutor.ExecuteCommandAndOutputAsync(
+                var exitCode = await CommandExecutor.ExecuteAndOutputAsync(
                     "dotnet",
                     arguments,
                     cancellationToken: cancellationToken);
