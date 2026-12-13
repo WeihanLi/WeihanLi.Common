@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -85,7 +91,8 @@
 
 
   <h1 id="WeihanLi_Common_Helpers_WebRequestHelper" data-uid="WeihanLi.Common.Helpers.WebRequestHelper" class="text-break">
-Class WebRequestHelper  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L15"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class WebRequestHelper</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L15"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -149,494 +156,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 </h2>
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync__1_System_String_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync``1(System.String)">
-  HttpGetForAsync&lt;T&gt;(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L266"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpGetForAsync&lt;T&gt;(string url)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>T</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync__1_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync``1(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  HttpGetForAsync&lt;T&gt;(string, IDictionary&lt;string, string&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L337"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpGetForAsync&lt;T&gt;(string url, IDictionary&lt;string, string&gt;? parameters)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>parameters</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>T</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync__1_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync``1(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpGetForAsync&lt;T&gt;(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L270"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpGetForAsync&lt;T&gt;(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>T</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync__1_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync``1(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpGetForAsync&lt;T&gt;(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L274"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpGetForAsync&lt;T&gt;(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders, WebProxy? proxy)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>T</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_System_String_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes(System.String)">
-  HttpGetForBytes(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L146"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>HTTP GET请求，返回字节数组</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static byte[] HttpGetForBytes(string url)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd><p>url</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  HttpGetForBytes(string, IDictionary&lt;string, string&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L309"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static byte[] HttpGetForBytes(string url, IDictionary&lt;string, string&gt;? parameters)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>parameters</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpGetForBytes(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L155"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>HTTP GET请求，返回字节数组</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static byte[] HttpGetForBytes(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd><p>url</p>
-</dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd><p>customHeaders</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpGetForBytes(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L165"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>HTTP GET请求，返回字节数组</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static byte[] HttpGetForBytes(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders, WebProxy? proxy)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_System_String_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync(System.String)">
-  HttpGetForBytesAsync(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L198"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpGetForBytesAsync(string url)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  HttpGetForBytesAsync(string, IDictionary&lt;string, string&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L318"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpGetForBytesAsync(string url, IDictionary&lt;string, string&gt;? parameters)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>parameters</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpGetForBytesAsync(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L200"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpGetForBytesAsync(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpGetForBytesAsync(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L209"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>HTTP GET请求，返回字节数组</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpGetForBytesAsync(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders, WebProxy? proxy)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor__1_System_String_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor``1(System.String)">
-  HttpGetFor&lt;T&gt;(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L253"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetFor&lt;T&gt;(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L253"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -673,11 +197,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor__1_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor``1(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  HttpGetFor&lt;T&gt;(string, IDictionary&lt;string, string&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L327"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetFor&lt;T&gt;(string, IDictionary&lt;string, string&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L327"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -716,11 +240,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor__1_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor``1(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpGetFor&lt;T&gt;(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L257"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetFor&lt;T&gt;(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L257"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -759,11 +283,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetFor__1_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetFor``1(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpGetFor&lt;T&gt;(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L261"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetFor&lt;T&gt;(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L261"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -804,11 +328,494 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync__1_System_String_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync``1(System.String)">
+    <span dir="auto">HttpGetForAsync&lt;T&gt;(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L266"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpGetForAsync&lt;T&gt;(string url)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync__1_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync``1(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
+    <span dir="auto">HttpGetForAsync&lt;T&gt;(string, IDictionary&lt;string, string&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L337"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpGetForAsync&lt;T&gt;(string url, IDictionary&lt;string, string&gt;? parameters)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>parameters</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync__1_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync``1(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
+    <span dir="auto">HttpGetForAsync&lt;T&gt;(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L270"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpGetForAsync&lt;T&gt;(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForAsync__1_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForAsync``1(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
+    <span dir="auto">HttpGetForAsync&lt;T&gt;(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L274"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpGetForAsync&lt;T&gt;(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders, WebProxy? proxy)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_System_String_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes(System.String)">
+    <span dir="auto">HttpGetForBytes(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L146"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>HTTP GET请求，返回字节数组</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static byte[] HttpGetForBytes(string url)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>url</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
+    <span dir="auto">HttpGetForBytes(string, IDictionary&lt;string, string&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L309"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static byte[] HttpGetForBytes(string url, IDictionary&lt;string, string&gt;? parameters)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>parameters</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
+    <span dir="auto">HttpGetForBytes(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L155"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>HTTP GET请求，返回字节数组</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static byte[] HttpGetForBytes(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>url</p>
+</dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd><p>customHeaders</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytes_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytes(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
+    <span dir="auto">HttpGetForBytes(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L165"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>HTTP GET请求，返回字节数组</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static byte[] HttpGetForBytes(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders, WebProxy? proxy)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_System_String_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync(System.String)">
+    <span dir="auto">HttpGetForBytesAsync(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L198"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpGetForBytesAsync(string url)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
+    <span dir="auto">HttpGetForBytesAsync(string, IDictionary&lt;string, string&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L318"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpGetForBytesAsync(string url, IDictionary&lt;string, string&gt;? parameters)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>parameters</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
+    <span dir="auto">HttpGetForBytesAsync(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L200"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpGetForBytesAsync(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetForBytesAsync_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetForBytesAsync(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
+    <span dir="auto">HttpGetForBytesAsync(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L209"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>HTTP GET请求，返回字节数组</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpGetForBytesAsync(string url, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders, WebProxy? proxy)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_System_String_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString(System.String)">
-  HttpGetString(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L26"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetString(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L26"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP GET请求，返回字符串</p>
@@ -842,11 +849,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  HttpGetString(string, IDictionary&lt;string, string&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L285"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetString(string, IDictionary&lt;string, string&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L285"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP GET 请求，返回字符串</p>
@@ -883,11 +890,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpGetString(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L35"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetString(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L35"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP GET请求，返回字符串</p>
@@ -923,11 +930,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetString_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetString(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpGetString(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L45"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetString(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L45"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP GET请求，返回字符串</p>
@@ -967,11 +974,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_System_String_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync(System.String)">
-  HttpGetStringAsync(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L81"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetStringAsync(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L81"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP GET请求，返回字符串</p>
@@ -1005,11 +1012,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  HttpGetStringAsync(string, IDictionary&lt;string, string&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L300"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetStringAsync(string, IDictionary&lt;string, string&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L300"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP GET 请求，返回字符串</p>
@@ -1046,11 +1053,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpGetStringAsync(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L90"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetStringAsync(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L90"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP GET请求，返回字符串</p>
@@ -1086,11 +1093,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpGetStringAsync_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpGetStringAsync(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpGetStringAsync(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L100"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpGetStringAsync(string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L100"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP GET请求，返回字符串</p>
@@ -1128,11 +1135,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPost_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPost*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPost_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPost*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPost_System_String_System_Byte___System_Boolean_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPost(System.String,System.Byte[],System.Boolean,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpPost(string, byte[], bool, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L431"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPost(string, byte[], bool, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L431"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP POST 请求，返回字符串</p>
@@ -1176,11 +1183,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPost_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPost*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPost_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPost*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPost_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPost(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  HttpPost(string, IDictionary&lt;string, string&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L364"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPost(string, IDictionary&lt;string, string&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L364"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP POST 请求，返回字符串</p>
@@ -1217,11 +1224,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostAsync_System_String_System_Byte___System_Boolean_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostAsync(System.String,System.Byte[],System.Boolean,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpPostAsync(string, byte[], bool, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L474"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostAsync(string, byte[], bool, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L474"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP POST 请求，返回字符串</p>
@@ -1265,11 +1272,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostAsync_System_String_System_Byte___System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostAsync(System.String,System.Byte[],System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpPostAsync(string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L508"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostAsync(string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L508"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1309,11 +1316,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostAsync_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostAsync(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  HttpPostAsync(string, IDictionary&lt;string, string&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L375"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostAsync(string, IDictionary&lt;string, string&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L375"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HTTP POST 请求，返回字符串</p>
@@ -1350,11 +1357,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_Byte_____System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.Byte[]}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpPostFile(string, IEnumerable&lt;KeyValuePair&lt;string, byte[]&gt;&gt;, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L787"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostFile(string, IEnumerable&lt;KeyValuePair&lt;string, byte[]&gt;&gt;, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L787"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>PostMultiFile</p>
@@ -1397,11 +1404,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_System_String_System_Collections_Generic_IEnumerable_System_String__System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile(System.String,System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpPostFile(string, IEnumerable&lt;string&gt;, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L773"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostFile(string, IEnumerable&lt;string&gt;, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L773"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>PostMultiFile</p>
@@ -1444,11 +1451,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_System_String_System_String_System_Byte___System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile(System.String,System.String,System.Byte[],System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpPostFile(string, string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L717"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostFile(string, string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L717"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>PostFile</p>
@@ -1497,11 +1504,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFile_System_String_System_String_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFile(System.String,System.String,System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpPostFile(string, string, string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L703"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostFile(string, string, string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L703"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>PostFile
@@ -1549,11 +1556,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_Byte_____System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync(System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.Byte[]}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpPostFileAsync(string, IEnumerable&lt;KeyValuePair&lt;string, byte[]&gt;&gt;, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L929"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostFileAsync(string, IEnumerable&lt;KeyValuePair&lt;string, byte[]&gt;&gt;, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L929"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Post Multi File Async</p>
@@ -1596,11 +1603,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_System_String_System_Collections_Generic_IEnumerable_System_String__System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync(System.String,System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpPostFileAsync(string, IEnumerable&lt;string&gt;, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L915"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostFileAsync(string, IEnumerable&lt;string&gt;, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L915"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Post Multi File Async</p>
@@ -1643,11 +1650,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_System_String_System_String_System_Byte___System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync(System.String,System.String,System.Byte[],System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpPostFileAsync(string, string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L861"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostFileAsync(string, string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L861"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>PostFileAsync</p>
@@ -1696,11 +1703,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFileAsync_System_String_System_String_System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFileAsync(System.String,System.String,System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}})">
-  HttpPostFileAsync(string, string, string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L847"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostFileAsync(string, string, string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L847"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>PostFileAsync
@@ -1749,232 +1756,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForAsync__1_System_String_System_Byte___System_Boolean_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForAsync``1(System.String,System.Byte[],System.Boolean)">
-  HttpPostForAsync&lt;T&gt;(string, byte[], bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L548"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpPostForAsync&lt;T&gt;(string url, byte[] postData, bool isJsonFormat)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-    <dt><code>isJsonFormat</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>T</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytes*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytes_System_String_System_Byte___System_Boolean_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytes(System.String,System.Byte[],System.Boolean,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpPostForBytes(string, byte[], bool, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L552"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static byte[] HttpPostForBytes(string url, byte[] postData, bool isJsonFormat, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders = null, WebProxy? proxy = null)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-    <dt><code>isJsonFormat</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
-    <dd></dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytes*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytes_System_String_System_Byte___System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytes(System.String,System.Byte[],System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpPostForBytes(string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L589"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static byte[] HttpPostForBytes(string url, byte[] postData, string contentType, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders = null, WebProxy? proxy = null)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-    <dt><code>contentType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytesAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytesAsync_System_String_System_Byte___System_Boolean_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytesAsync(System.String,System.Byte[],System.Boolean,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpPostForBytesAsync(string, byte[], bool, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L624"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpPostForBytesAsync(string url, byte[] postData, bool isJsonFormat, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders = null, WebProxy? proxy = null)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-    <dt><code>isJsonFormat</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
-    <dd></dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytesAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytesAsync_System_String_System_Byte___System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytesAsync(System.String,System.Byte[],System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
-  HttpPostForBytesAsync(string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L658"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpPostForBytesAsync(string url, byte[] postData, string contentType, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders = null, WebProxy? proxy = null)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
-    <dd></dd>
-    <dt><code>contentType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFor*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFor*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostFor__1_System_String_System_Byte___System_Boolean_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostFor``1(System.String,System.Byte[],System.Boolean)">
-  HttpPostFor&lt;T&gt;(string, byte[], bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L544"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostFor&lt;T&gt;(string, byte[], bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L544"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2015,11 +1801,321 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForAsync__1_System_String_System_Byte___System_Boolean_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForAsync``1(System.String,System.Byte[],System.Boolean)">
+    <span dir="auto">HttpPostForAsync&lt;T&gt;(string, byte[], bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L548"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;T&gt; HttpPostForAsync&lt;T&gt;(string url, byte[] postData, bool isJsonFormat)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+    <dt><code>isJsonFormat</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytes*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytes_System_String_System_Byte___System_Boolean_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytes(System.String,System.Byte[],System.Boolean,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
+    <span dir="auto">HttpPostForBytes(string, byte[], bool, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L552"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static byte[] HttpPostForBytes(string url, byte[] postData, bool isJsonFormat, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders = null, WebProxy? proxy = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+    <dt><code>isJsonFormat</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytes_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytes*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytes_System_String_System_Byte___System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytes(System.String,System.Byte[],System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
+    <span dir="auto">HttpPostForBytes(string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L589"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static byte[] HttpPostForBytes(string url, byte[] postData, string contentType, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders = null, WebProxy? proxy = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+    <dt><code>contentType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytesAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytesAsync_System_String_System_Byte___System_Boolean_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytesAsync(System.String,System.Byte[],System.Boolean,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
+    <span dir="auto">HttpPostForBytesAsync(string, byte[], bool, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L624"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpPostForBytesAsync(string url, byte[] postData, bool isJsonFormat, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders = null, WebProxy? proxy = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+    <dt><code>isJsonFormat</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytesAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytesAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostForBytesAsync_System_String_System_Byte___System_String_System_Collections_Generic_IEnumerable_System_Collections_Generic_KeyValuePair_System_String_System_String___System_Net_WebProxy_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostForBytesAsync(System.String,System.Byte[],System.String,System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.String}},System.Net.WebProxy)">
+    <span dir="auto">HttpPostForBytesAsync(string, byte[], string, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;?, WebProxy?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L658"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;byte[]&gt; HttpPostForBytesAsync(string url, byte[] postData, string contentType, IEnumerable&lt;KeyValuePair&lt;string, string&gt;&gt;? customHeaders = null, WebProxy? proxy = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>postData</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+    <dt><code>contentType</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>customHeaders</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2">KeyValuePair</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>proxy</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.webproxy">WebProxy</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJson_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJson*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJson__1_System_String___0_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJson``1(System.String,``0)">
+    <span dir="auto">HttpPostJson&lt;T&gt;(string, T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L387"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Http</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string HttpPostJson&lt;T&gt;(string url, T data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>data</code> <span class="xref">T</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJson_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJson*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJson__1_System_String___0_System_Text_Encoding_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJson``1(System.String,``0,System.Text.Encoding)">
+    <span dir="auto">HttpPostJson&lt;T&gt;(string, T, Encoding)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L390"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string HttpPostJson&lt;T&gt;(string url, T data, Encoding encoding)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>data</code> <span class="xref">T</span></dt>
+    <dd></dd>
+    <dt><code>encoding</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.encoding">Encoding</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonAsync__1_System_String___0_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonAsync``1(System.String,``0)">
-  HttpPostJsonAsync&lt;T&gt;(string, T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L400"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostJsonAsync&lt;T&gt;(string, T)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L400"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>HttpPostJsonAsync</p>
@@ -2059,11 +2155,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonAsync*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonAsync__1_System_String___0_System_Text_Encoding_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonAsync``1(System.String,``0,System.Text.Encoding)">
-  HttpPostJsonAsync&lt;T&gt;(string, T, Encoding)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L403"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostJsonAsync&lt;T&gt;(string, T, Encoding)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L403"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2104,103 +2200,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonForAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonForAsync__2_System_String___0_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonForAsync``2(System.String,``0)">
-  HttpPostJsonForAsync&lt;TRequest, TResponse&gt;(string, TRequest)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L414"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;TResponse&gt; HttpPostJsonForAsync&lt;TRequest, TResponse&gt;(string url, TRequest data)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>data</code> <span class="xref">TRequest</span></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;TResponse&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>TRequest</code></dt>
-    <dd></dd>
-    <dt><code>TResponse</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonForAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonForAsync__2_System_String___0_System_Text_Encoding_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonForAsync``2(System.String,``0,System.Text.Encoding)">
-  HttpPostJsonForAsync&lt;TRequest, TResponse&gt;(string, TRequest, Encoding)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L418"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;TResponse&gt; HttpPostJsonForAsync&lt;TRequest, TResponse&gt;(string url, TRequest data, Encoding encoding)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>data</code> <span class="xref">TRequest</span></dt>
-    <dd></dd>
-    <dt><code>encoding</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.encoding">Encoding</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;TResponse&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>TRequest</code></dt>
-    <dd></dd>
-    <dt><code>TResponse</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonFor*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonFor*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonFor__2_System_String___0_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonFor``2(System.String,``0)">
-  HttpPostJsonFor&lt;TRequest, TResponse&gt;(string, TRequest)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L406"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostJsonFor&lt;TRequest, TResponse&gt;(string, TRequest)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L406"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2241,11 +2245,11 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonFor*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonFor_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonFor*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonFor__2_System_String___0_System_Text_Encoding_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonFor``2(System.String,``0,System.Text.Encoding)">
-  HttpPostJsonFor&lt;TRequest, TResponse&gt;(string, TRequest, Encoding)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L410"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HttpPostJsonFor&lt;TRequest, TResponse&gt;(string, TRequest, Encoding)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L410"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -2288,69 +2292,70 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
 
 
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJson_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJson*"></a>
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonForAsync*" data-overload></a>
 
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJson__1_System_String___0_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJson``1(System.String,``0)">
-  HttpPostJson&lt;T&gt;(string, T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L387"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Http</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static string HttpPostJson&lt;T&gt;(string url, T data)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>data</code> <span class="xref">T</span></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>T</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJson_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJson*"></a>
-
-  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJson__1_System_String___0_System_Text_Encoding_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJson``1(System.String,``0,System.Text.Encoding)">
-  HttpPostJson&lt;T&gt;(string, T, Encoding)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L390"><i class="bi bi-code-slash"></i></a>
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonForAsync__2_System_String___0_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonForAsync``2(System.String,``0)">
+    <span dir="auto">HttpPostJsonForAsync&lt;TRequest, TResponse&gt;(string, TRequest)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L414"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static string HttpPostJson&lt;T&gt;(string url, T data, Encoding encoding)</code></pre>
+    <pre><code class="lang-csharp hljs">public static Task&lt;TResponse&gt; HttpPostJsonForAsync&lt;TRequest, TResponse&gt;(string url, TRequest data)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
     <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
     <dd></dd>
-    <dt><code>data</code> <span class="xref">T</span></dt>
+    <dt><code>data</code> <span class="xref">TRequest</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;TResponse&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TRequest</code></dt>
+    <dd></dd>
+    <dt><code>TResponse</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonForAsync_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonForAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Helpers_WebRequestHelper_HttpPostJsonForAsync__2_System_String___0_System_Text_Encoding_" data-uid="WeihanLi.Common.Helpers.WebRequestHelper.HttpPostJsonForAsync``2(System.String,``0,System.Text.Encoding)">
+    <span dir="auto">HttpPostJsonForAsync&lt;TRequest, TResponse&gt;(string, TRequest, Encoding)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Helpers/WebRequestHelper.cs/#L418"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;TResponse&gt; HttpPostJsonForAsync&lt;TRequest, TResponse&gt;(string url, TRequest data, Encoding encoding)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>data</code> <span class="xref">TRequest</span></dt>
     <dd></dd>
     <dt><code>encoding</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.encoding">Encoding</a></dt>
     <dd></dd>
@@ -2358,13 +2363,15 @@ Class WebRequestHelper  <a class="header-action link-secondary" title="View sour
 
   <h4 class="section">Returns</h4>
   <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;TResponse&gt;</dt>
     <dd></dd>
   </dl>
 
   <h4 class="section">Type Parameters</h4>
   <dl class="parameters">
-    <dt><code>T</code></dt>
+    <dt><code>TRequest</code></dt>
+    <dd></dd>
+    <dt><code>TResponse</code></dt>
     <dd></dd>
   </dl>
 

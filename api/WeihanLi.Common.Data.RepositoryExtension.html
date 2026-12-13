@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -85,7 +91,8 @@
 
 
   <h1 id="WeihanLi_Common_Data_RepositoryExtension" data-uid="WeihanLi.Common.Data.RepositoryExtension" class="text-break">
-Class RepositoryExtension  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L5"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class RepositoryExtension</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L5"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -148,11 +155,52 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 </h2>
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_CountAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.CountAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_Count_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Count*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Count__1_WeihanLi_Common_Data_IReadOnlyRepository___0__" data-uid="WeihanLi.Common.Data.RepositoryExtension.Count``1(WeihanLi.Common.Data.IReadOnlyRepository{``0})">
+    <span dir="auto">Count&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L7"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int Count&lt;TEntity&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>repository</code> <a class="xref" href="WeihanLi.Common.Data.IReadOnlyRepository-1.html">IReadOnlyRepository</a>&lt;TEntity&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Data_RepositoryExtension_CountAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.CountAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_CountAsync__1_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Threading_CancellationToken_" data-uid="WeihanLi.Common.Data.RepositoryExtension.CountAsync``1(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Threading.CancellationToken)">
-  CountAsync&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L9"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CountAsync&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L9"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -191,18 +239,18 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_Count_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Count*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_Fetch_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Fetch*" data-overload></a>
 
-  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Count__1_WeihanLi_Common_Data_IReadOnlyRepository___0__" data-uid="WeihanLi.Common.Data.RepositoryExtension.Count``1(WeihanLi.Common.Data.IReadOnlyRepository{``0})">
-  Count&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L7"><i class="bi bi-code-slash"></i></a>
+  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Fetch__1_WeihanLi_Common_Data_IReadOnlyRepository___0__" data-uid="WeihanLi.Common.Data.RepositoryExtension.Fetch``1(WeihanLi.Common.Data.IReadOnlyRepository{``0})">
+    <span dir="auto">Fetch&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L17"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static int Count&lt;TEntity&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository)</code></pre>
+    <pre><code class="lang-csharp hljs">public static TEntity? Fetch&lt;TEntity&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -213,7 +261,7 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
   <h4 class="section">Returns</h4>
   <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dt><span class="xref">TEntity</span></dt>
     <dd></dd>
   </dl>
 
@@ -232,11 +280,58 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_FetchAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.FetchAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_Fetch_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Fetch*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Fetch__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Fetch``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean)">
+    <span dir="auto">Fetch&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L22"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static TEntity? Fetch&lt;TEntity, TProperty&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt; orderByExpression, bool ascending = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>repository</code> <a class="xref" href="WeihanLi.Common.Data.IReadOnlyRepository-1.html">IReadOnlyRepository</a>&lt;TEntity&gt;</dt>
+    <dd></dd>
+    <dt><code>orderByExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, TProperty&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>ascending</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">TEntity</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd></dd>
+    <dt><code>TProperty</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Data_RepositoryExtension_FetchAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.FetchAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_FetchAsync__1_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Threading_CancellationToken_" data-uid="WeihanLi.Common.Data.RepositoryExtension.FetchAsync``1(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Threading.CancellationToken)">
-  FetchAsync&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L19"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FetchAsync&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L19"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -275,11 +370,11 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_FetchAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.FetchAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_FetchAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.FetchAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_FetchAsync__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_System_Threading_CancellationToken_" data-uid="WeihanLi.Common.Data.RepositoryExtension.FetchAsync``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean,System.Threading.CancellationToken)">
-  FetchAsync&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L24"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FetchAsync&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L24"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -324,18 +419,18 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_Fetch_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Fetch*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_GetAll_" data-uid="WeihanLi.Common.Data.RepositoryExtension.GetAll*" data-overload></a>
 
-  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Fetch__1_WeihanLi_Common_Data_IReadOnlyRepository___0__" data-uid="WeihanLi.Common.Data.RepositoryExtension.Fetch``1(WeihanLi.Common.Data.IReadOnlyRepository{``0})">
-  Fetch&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L17"><i class="bi bi-code-slash"></i></a>
+  <h3 id="WeihanLi_Common_Data_RepositoryExtension_GetAll__1_WeihanLi_Common_Data_IReadOnlyRepository___0__" data-uid="WeihanLi.Common.Data.RepositoryExtension.GetAll``1(WeihanLi.Common.Data.IReadOnlyRepository{``0})">
+    <span dir="auto">GetAll&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L27"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static TEntity? Fetch&lt;TEntity&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository)</code></pre>
+    <pre><code class="lang-csharp hljs">public static List&lt;TEntity&gt; GetAll&lt;TEntity&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -346,7 +441,7 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
   <h4 class="section">Returns</h4>
   <dl class="parameters">
-    <dt><span class="xref">TEntity</span></dt>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TEntity&gt;</dt>
     <dd></dd>
   </dl>
 
@@ -365,58 +460,11 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_Fetch_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Fetch*"></a>
-
-  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Fetch__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Fetch``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean)">
-  Fetch&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L22"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static TEntity? Fetch&lt;TEntity, TProperty&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt; orderByExpression, bool ascending = false)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>repository</code> <a class="xref" href="WeihanLi.Common.Data.IReadOnlyRepository-1.html">IReadOnlyRepository</a>&lt;TEntity&gt;</dt>
-    <dd></dd>
-    <dt><code>orderByExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, TProperty&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>ascending</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><span class="xref">TEntity</span></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>TEntity</code></dt>
-    <dd></dd>
-    <dt><code>TProperty</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Data_RepositoryExtension_GetAllAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.GetAllAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_GetAllAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.GetAllAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_GetAllAsync__1_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Threading_CancellationToken_" data-uid="WeihanLi.Common.Data.RepositoryExtension.GetAllAsync``1(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Threading.CancellationToken)">
-  GetAllAsync&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L30"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetAllAsync&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L30"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -455,18 +503,18 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_GetAll_" data-uid="WeihanLi.Common.Data.RepositoryExtension.GetAll*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_LongCount_" data-uid="WeihanLi.Common.Data.RepositoryExtension.LongCount*" data-overload></a>
 
-  <h3 id="WeihanLi_Common_Data_RepositoryExtension_GetAll__1_WeihanLi_Common_Data_IReadOnlyRepository___0__" data-uid="WeihanLi.Common.Data.RepositoryExtension.GetAll``1(WeihanLi.Common.Data.IReadOnlyRepository{``0})">
-  GetAll&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L27"><i class="bi bi-code-slash"></i></a>
+  <h3 id="WeihanLi_Common_Data_RepositoryExtension_LongCount__1_WeihanLi_Common_Data_IReadOnlyRepository___0__" data-uid="WeihanLi.Common.Data.RepositoryExtension.LongCount``1(WeihanLi.Common.Data.IReadOnlyRepository{``0})">
+    <span dir="auto">LongCount&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L12"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static List&lt;TEntity&gt; GetAll&lt;TEntity&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository)</code></pre>
+    <pre><code class="lang-csharp hljs">public static long LongCount&lt;TEntity&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -477,7 +525,7 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
   <h4 class="section">Returns</h4>
   <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TEntity&gt;</dt>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
     <dd></dd>
   </dl>
 
@@ -496,11 +544,11 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_LongCountAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.LongCountAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_LongCountAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.LongCountAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_LongCountAsync__1_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Threading_CancellationToken_" data-uid="WeihanLi.Common.Data.RepositoryExtension.LongCountAsync``1(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Threading.CancellationToken)">
-  LongCountAsync&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L14"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">LongCountAsync&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L14"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -539,29 +587,35 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_LongCount_" data-uid="WeihanLi.Common.Data.RepositoryExtension.LongCount*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_Top_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Top*" data-overload></a>
 
-  <h3 id="WeihanLi_Common_Data_RepositoryExtension_LongCount__1_WeihanLi_Common_Data_IReadOnlyRepository___0__" data-uid="WeihanLi.Common.Data.RepositoryExtension.LongCount``1(WeihanLi.Common.Data.IReadOnlyRepository{``0})">
-  LongCount&lt;TEntity&gt;(IReadOnlyRepository&lt;TEntity&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L12"><i class="bi bi-code-slash"></i></a>
+  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Top__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Int32_System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Top``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Int32,System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean)">
+    <span dir="auto">Top&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, int, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L33"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static long LongCount&lt;TEntity&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository)</code></pre>
+    <pre><code class="lang-csharp hljs">public static List&lt;TEntity&gt; Top&lt;TEntity, TProperty&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository, int count, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt; orderByExpression, bool ascending = false)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
     <dt><code>repository</code> <a class="xref" href="WeihanLi.Common.Data.IReadOnlyRepository-1.html">IReadOnlyRepository</a>&lt;TEntity&gt;</dt>
     <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>orderByExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, TProperty&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>ascending</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
   </dl>
 
   <h4 class="section">Returns</h4>
   <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TEntity&gt;</dt>
     <dd></dd>
   </dl>
 
@@ -569,6 +623,8 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
   <dl class="parameters">
     <dt><code>TEntity</code></dt>
     <dd></dd>
+    <dt><code>TProperty</code></dt>
+    <dd></dd>
   </dl>
 
 
@@ -580,11 +636,113 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_TopAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.TopAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_Top_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Top*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Top__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Int32_System_Linq_Expressions_Expression_System_Func___0_System_Boolean___System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Top``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean)">
+    <span dir="auto">Top&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, int, Expression&lt;Func&lt;TEntity, bool&gt;&gt;, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L39"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static List&lt;TEntity&gt; Top&lt;TEntity, TProperty&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository, int count, Expression&lt;Func&lt;TEntity, bool&gt;&gt; whereExpression, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt; orderByExpression, bool ascending = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>repository</code> <a class="xref" href="WeihanLi.Common.Data.IReadOnlyRepository-1.html">IReadOnlyRepository</a>&lt;TEntity&gt;</dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>whereExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>orderByExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, TProperty&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>ascending</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TEntity&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd></dd>
+    <dt><code>TProperty</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Data_RepositoryExtension_TopAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.TopAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_Data_RepositoryExtension_TopAsync__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Int32_System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_System_Threading_CancellationToken_" data-uid="WeihanLi.Common.Data.RepositoryExtension.TopAsync``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Int32,System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean,System.Threading.CancellationToken)">
+    <span dir="auto">TopAsync&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, int, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L36"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;List&lt;TEntity&gt;&gt; TopAsync&lt;TEntity, TProperty&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository, int count, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt; orderByExpression, bool ascending = false, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>repository</code> <a class="xref" href="WeihanLi.Common.Data.IReadOnlyRepository-1.html">IReadOnlyRepository</a>&lt;TEntity&gt;</dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>orderByExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, TProperty&gt;&gt;</dt>
+    <dd></dd>
+    <dt><code>ascending</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TEntity&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd></dd>
+    <dt><code>TProperty</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_Data_RepositoryExtension_TopAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.TopAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_TopAsync__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Int32_System_Linq_Expressions_Expression_System_Func___0_System_Boolean___System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_System_Threading_CancellationToken_" data-uid="WeihanLi.Common.Data.RepositoryExtension.TopAsync``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean,System.Threading.CancellationToken)">
-  TopAsync&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, int, Expression&lt;Func&lt;TEntity, bool&gt;&gt;, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L42"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TopAsync&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, int, Expression&lt;Func&lt;TEntity, bool&gt;&gt;, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L42"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -633,162 +791,11 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_TopAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.TopAsync*"></a>
-
-  <h3 id="WeihanLi_Common_Data_RepositoryExtension_TopAsync__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Int32_System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_System_Threading_CancellationToken_" data-uid="WeihanLi.Common.Data.RepositoryExtension.TopAsync``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Int32,System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean,System.Threading.CancellationToken)">
-  TopAsync&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, int, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L36"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static Task&lt;List&lt;TEntity&gt;&gt; TopAsync&lt;TEntity, TProperty&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository, int count, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt; orderByExpression, bool ascending = false, CancellationToken cancellationToken = default)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>repository</code> <a class="xref" href="WeihanLi.Common.Data.IReadOnlyRepository-1.html">IReadOnlyRepository</a>&lt;TEntity&gt;</dt>
-    <dd></dd>
-    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
-    <dd></dd>
-    <dt><code>orderByExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, TProperty&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>ascending</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
-    <dd></dd>
-    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TEntity&gt;&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>TEntity</code></dt>
-    <dd></dd>
-    <dt><code>TProperty</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Data_RepositoryExtension_Top_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Top*"></a>
-
-  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Top__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Int32_System_Linq_Expressions_Expression_System_Func___0_System_Boolean___System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Top``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean)">
-  Top&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, int, Expression&lt;Func&lt;TEntity, bool&gt;&gt;, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L39"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static List&lt;TEntity&gt; Top&lt;TEntity, TProperty&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository, int count, Expression&lt;Func&lt;TEntity, bool&gt;&gt; whereExpression, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt; orderByExpression, bool ascending = false)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>repository</code> <a class="xref" href="WeihanLi.Common.Data.IReadOnlyRepository-1.html">IReadOnlyRepository</a>&lt;TEntity&gt;</dt>
-    <dd></dd>
-    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
-    <dd></dd>
-    <dt><code>whereExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>orderByExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, TProperty&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>ascending</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TEntity&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>TEntity</code></dt>
-    <dd></dd>
-    <dt><code>TProperty</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Data_RepositoryExtension_Top_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Top*"></a>
-
-  <h3 id="WeihanLi_Common_Data_RepositoryExtension_Top__2_WeihanLi_Common_Data_IReadOnlyRepository___0__System_Int32_System_Linq_Expressions_Expression_System_Func___0___1___System_Boolean_" data-uid="WeihanLi.Common.Data.RepositoryExtension.Top``2(WeihanLi.Common.Data.IReadOnlyRepository{``0},System.Int32,System.Linq.Expressions.Expression{System.Func{``0,``1}},System.Boolean)">
-  Top&lt;TEntity, TProperty&gt;(IReadOnlyRepository&lt;TEntity&gt;, int, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt;, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L33"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static List&lt;TEntity&gt; Top&lt;TEntity, TProperty&gt;(this IReadOnlyRepository&lt;TEntity&gt; repository, int count, Expression&lt;Func&lt;TEntity, TProperty&gt;&gt; orderByExpression, bool ascending = false)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>repository</code> <a class="xref" href="WeihanLi.Common.Data.IReadOnlyRepository-1.html">IReadOnlyRepository</a>&lt;TEntity&gt;</dt>
-    <dd></dd>
-    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
-    <dd></dd>
-    <dt><code>orderByExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1">Expression</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, TProperty&gt;&gt;</dt>
-    <dd></dd>
-    <dt><code>ascending</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;TEntity&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>TEntity</code></dt>
-    <dd></dd>
-    <dt><code>TProperty</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_Data_RepositoryExtension_UpdateAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_UpdateAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_UpdateAsync__1_WeihanLi_Common_Data_IRepository___0____0_System_Linq_Expressions_Expression_System_Func___0_System_Object_____" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateAsync``1(WeihanLi.Common.Data.IRepository{``0},``0,System.Linq.Expressions.Expression{System.Func{``0,System.Object}}[])">
-  UpdateAsync&lt;TEntity&gt;(IRepository&lt;TEntity&gt;, TEntity, params Expression&lt;Func&lt;TEntity, object?&gt;&gt;[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L49"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UpdateAsync&lt;TEntity&gt;(IRepository&lt;TEntity&gt;, TEntity, params Expression&lt;Func&lt;TEntity, object?&gt;&gt;[])</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L49"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -829,11 +836,11 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_UpdateAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_UpdateAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_UpdateAsync__1_WeihanLi_Common_Data_IRepository___0____0_System_String___" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateAsync``1(WeihanLi.Common.Data.IRepository{``0},``0,System.String[])">
-  UpdateAsync&lt;TEntity&gt;(IRepository&lt;TEntity&gt;, TEntity, params string[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L45"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UpdateAsync&lt;TEntity&gt;(IRepository&lt;TEntity&gt;, TEntity, params string[])</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L45"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -874,11 +881,11 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_UpdateWithoutAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateWithoutAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_UpdateWithoutAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateWithoutAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_UpdateWithoutAsync__1_WeihanLi_Common_Data_IRepository___0____0_System_Linq_Expressions_Expression_System_Func___0_System_Object_____" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateWithoutAsync``1(WeihanLi.Common.Data.IRepository{``0},``0,System.Linq.Expressions.Expression{System.Func{``0,System.Object}}[])">
-  UpdateWithoutAsync&lt;TEntity&gt;(IRepository&lt;TEntity&gt;, TEntity, params Expression&lt;Func&lt;TEntity, object?&gt;&gt;[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L59"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UpdateWithoutAsync&lt;TEntity&gt;(IRepository&lt;TEntity&gt;, TEntity, params Expression&lt;Func&lt;TEntity, object?&gt;&gt;[])</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L59"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -919,11 +926,11 @@ Class RepositoryExtension  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="WeihanLi_Common_Data_RepositoryExtension_UpdateWithoutAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateWithoutAsync*"></a>
+  <a id="WeihanLi_Common_Data_RepositoryExtension_UpdateWithoutAsync_" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateWithoutAsync*" data-overload></a>
 
   <h3 id="WeihanLi_Common_Data_RepositoryExtension_UpdateWithoutAsync__1_WeihanLi_Common_Data_IRepository___0____0_System_String___" data-uid="WeihanLi.Common.Data.RepositoryExtension.UpdateWithoutAsync``1(WeihanLi.Common.Data.IRepository{``0},``0,System.String[])">
-  UpdateWithoutAsync&lt;TEntity&gt;(IRepository&lt;TEntity&gt;, TEntity, params string[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L55"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UpdateWithoutAsync&lt;TEntity&gt;(IRepository&lt;TEntity&gt;, TEntity, params string[])</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/Data/RepositoryExtension.cs/#L55"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>

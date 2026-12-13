@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -85,7 +91,8 @@
 
 
   <h1 id="WeihanLi_Common_IDependencyResolver" data-uid="WeihanLi.Common.IDependencyResolver" class="text-break">
-Interface IDependencyResolver  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/IDependencyResolver.cs/#L8"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Interface IDependencyResolver</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/IDependencyResolver.cs/#L8"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -278,11 +285,11 @@ Interface IDependencyResolver  <a class="header-action link-secondary" title="Vi
 </h2>
 
 
-  <a id="WeihanLi_Common_IDependencyResolver_GetServices_" data-uid="WeihanLi.Common.IDependencyResolver.GetServices*"></a>
+  <a id="WeihanLi_Common_IDependencyResolver_GetServices_" data-uid="WeihanLi.Common.IDependencyResolver.GetServices*" data-overload></a>
 
   <h3 id="WeihanLi_Common_IDependencyResolver_GetServices_System_Type_" data-uid="WeihanLi.Common.IDependencyResolver.GetServices(System.Type)">
-  GetServices(Type)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/IDependencyResolver.cs/#L15"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetServices(Type)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/IDependencyResolver.cs/#L15"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets all registered service instances for the specified service type.</p>
@@ -317,56 +324,11 @@ Interface IDependencyResolver  <a class="header-action link-secondary" title="Vi
 
 
 
-  <a id="WeihanLi_Common_IDependencyResolver_TryInvokeServiceAsync_" data-uid="WeihanLi.Common.IDependencyResolver.TryInvokeServiceAsync*"></a>
-
-  <h3 id="WeihanLi_Common_IDependencyResolver_TryInvokeServiceAsync__1_System_Func___0_System_Threading_Tasks_Task__" data-uid="WeihanLi.Common.IDependencyResolver.TryInvokeServiceAsync``1(System.Func{``0,System.Threading.Tasks.Task})">
-  TryInvokeServiceAsync&lt;TService&gt;(Func&lt;TService, Task&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/IDependencyResolver.cs/#L31"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Resolves a service and invokes the specified asynchronous action when the service is available.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">Task&lt;bool&gt; TryInvokeServiceAsync&lt;TService&gt;(Func&lt;TService, Task&gt; action)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>action</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TService, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a>&gt;</dt>
-    <dd><p>The asynchronous action to invoke with the resolved service instance.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
-    <dd><p><a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> when the service is resolved and the action is invoked; otherwise, <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>TService</code></dt>
-    <dd><p>The service type to resolve.</p>
-</dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="WeihanLi_Common_IDependencyResolver_TryInvokeService_" data-uid="WeihanLi.Common.IDependencyResolver.TryInvokeService*"></a>
+  <a id="WeihanLi_Common_IDependencyResolver_TryInvokeService_" data-uid="WeihanLi.Common.IDependencyResolver.TryInvokeService*" data-overload></a>
 
   <h3 id="WeihanLi_Common_IDependencyResolver_TryInvokeService__1_System_Action___0__" data-uid="WeihanLi.Common.IDependencyResolver.TryInvokeService``1(System.Action{``0})">
-  TryInvokeService&lt;TService&gt;(Action&lt;TService&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/IDependencyResolver.cs/#L23"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TryInvokeService&lt;TService&gt;(Action&lt;TService&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/IDependencyResolver.cs/#L23"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Resolves a service and invokes the specified action when the service is available.</p>
@@ -387,6 +349,51 @@ Interface IDependencyResolver  <a class="header-action link-secondary" title="Vi
   <h4 class="section">Returns</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> when the service is resolved and the action is invoked; otherwise, <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TService</code></dt>
+    <dd><p>The service type to resolve.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="WeihanLi_Common_IDependencyResolver_TryInvokeServiceAsync_" data-uid="WeihanLi.Common.IDependencyResolver.TryInvokeServiceAsync*" data-overload></a>
+
+  <h3 id="WeihanLi_Common_IDependencyResolver_TryInvokeServiceAsync__1_System_Func___0_System_Threading_Tasks_Task__" data-uid="WeihanLi.Common.IDependencyResolver.TryInvokeServiceAsync``1(System.Func{``0,System.Threading.Tasks.Task})">
+    <span dir="auto">TryInvokeServiceAsync&lt;TService&gt;(Func&lt;TService, Task&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/WeihanLi/WeihanLi.Common/blob/master/src/WeihanLi.Common/IDependencyResolver.cs/#L31"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Resolves a service and invokes the specified asynchronous action when the service is available.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;bool&gt; TryInvokeServiceAsync&lt;TService&gt;(Func&lt;TService, Task&gt; action)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>action</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TService, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a>&gt;</dt>
+    <dd><p>The asynchronous action to invoke with the resolved service instance.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
     <dd><p><a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> when the service is resolved and the action is invoked; otherwise, <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.</p>
 </dd>
   </dl>
