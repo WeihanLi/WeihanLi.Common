@@ -345,12 +345,12 @@ public sealed class DotNetPackageBuildProcess
                     .WithDependency("build")
                     .WithExecution(() =>
                     {
+                        var enableTestCoverage = EnvHelper.BooleanVal("CI") && !EnvHelper.BooleanVal("DISABLE_TEST_CODE_COVERAGE");
                         var disableGitHubActionSummaryReport = EnvHelper.BooleanVal("DISABLE_GITHUB_ACTIONS_TEST_SUMMARY");
-                        var enableGitHubActionsReport = string.Equals(EnvHelper.Val("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase)
-                            && !disableGitHubActionSummaryReport;
+                        var enableGitHubActionsReport = EnvHelper.BooleanVal("GITHUB_ACTIONS") && !disableGitHubActionSummaryReport;
                         List<string> testArguments = [];
                         List<string> testPackages = [];
-                        if (!EnvHelper.BooleanVal("DISABLE_TEST_CODE_COVERAGE"))
+                        if (enableTestCoverage)
                         {
                             testPackages.Add("Microsoft.Testing.Extensions.CodeCoverage");
                             testArguments.Add("--coverage");
