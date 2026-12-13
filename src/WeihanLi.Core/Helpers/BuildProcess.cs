@@ -345,9 +345,9 @@ public sealed class DotNetPackageBuildProcess
                     .WithDependency("build")
                     .WithExecution(() =>
                     {
-                        var enableTestCoverage = EnvHelper.BooleanVal("CI") && !EnvHelper.BooleanVal("DISABLE_TEST_CODE_COVERAGE");
                         var disableGitHubActionSummaryReport = EnvHelper.BooleanVal("DISABLE_GITHUB_ACTIONS_TEST_SUMMARY");
                         var enableGitHubActionsReport = EnvHelper.BooleanVal("GITHUB_ACTIONS") && !disableGitHubActionSummaryReport;
+                        var enableTestCoverage = (EnvHelper.BooleanVal("CI") || EnvHelper.BooleanVal("TF_BUILD") || enableGitHubActionsReport) && !EnvHelper.BooleanVal("DISABLE_TEST_CODE_COVERAGE");
                         List<string> testArguments = [];
                         List<string> testPackages = [];
                         if (enableTestCoverage)
