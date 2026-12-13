@@ -29,28 +29,23 @@ await DotNetPackageBuildProcess
                 Environment.GetEnvironmentVariable("GITHUB_ACTIONS"),
                 "true",
                 StringComparison.OrdinalIgnoreCase);
-            var collectCoverage = isGitHubActions && string.Equals(
-                Environment.GetEnvironmentVariable("COLLECT_COVERAGE"),
-                "true",
-                StringComparison.OrdinalIgnoreCase);
 
             var testArguments = new List<string>();
             if (isGitHubActions)
             {
-                testArguments.Add("--report-gh");
-                testArguments.Add("--report-gh-step-summary");
-                testArguments.Add("on");
-                testArguments.Add("--report-gh-step-summary-sections");
-                testArguments.Add("all");
-            }
-
-            if (collectCoverage)
-            {
+                // coverage
                 testArguments.Add("--coverage");
                 testArguments.Add("--coverage-output-format");
                 testArguments.Add("cobertura");
                 testArguments.Add("--coverage-output");
                 testArguments.Add("coverage.cobertura.xml");
+
+                // GitHub Actions report
+                testArguments.Add("--report-gh");
+                testArguments.Add("--report-gh-step-summary");
+                testArguments.Add("on");
+                testArguments.Add("--report-gh-step-summary-sections");
+                testArguments.Add("all");
             }
 
             foreach (var project in testProjects)

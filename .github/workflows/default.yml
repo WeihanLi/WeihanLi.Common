@@ -22,9 +22,9 @@ jobs:
       matrix:
         os: [ubuntu-latest, macOS-latest, windows-latest]
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - name: Setup .NET SDK
-      uses: WeihanLi/dotnet-install@v0.2.0
+      uses: WeihanLi/dotnet-install@v0.3.0
       with:
         version: |
           10.0.x
@@ -33,13 +33,3 @@ jobs:
       run: dotnet --info
     - name: build
       run: dotnet build.cs
-      env:
-        COLLECT_COVERAGE: ${{ matrix.os == 'ubuntu-latest' }}
-    - name: Upload coverage report
-      if: always() && matrix.os == 'ubuntu-latest'
-      uses: actions/upload-artifact@v4
-      with:
-        name: code-coverage
-        path: '**/coverage.cobertura.xml'
-        if-no-files-found: warn
-        retention-days: 14
