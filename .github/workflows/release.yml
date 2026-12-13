@@ -20,14 +20,14 @@ jobs:
     - name: Get Release Version
       shell: pwsh
       run: dotnet ./build/exportReleaseVersion.cs
-    - name: NuGet login (OIDC → temp API key)
+    - name: NuGet login
       uses: NuGet/login@v1
       id: login
       with:
         user: 'weihanli'
     - name: Build
       shell: pwsh
-      run: dotnet build.cs --stable=true
+      run: dotnet build.cs
       env:
           NuGet__ApiKey: ${{steps.login.outputs.NUGET_API_KEY}}
     - name: create release

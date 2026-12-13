@@ -312,7 +312,7 @@ public sealed class DotNetPackageBuildProcess
                 // args
                 Console.WriteLine(@"Executing command line:");
                 ConsoleHelper.WriteLineWithColor($@"  {Environment.CommandLine}", ConsoleColor.DarkGreen);
-                Console.WriteLine($@"Branch: {_branch}, stable: {_stable}");
+                Console.WriteLine($@"Branch from environment: {_branch}");
             })
             .WithTaskExecuting(task => ConsoleHelper.WriteLineWithColor($@"===== Task {task.Name} {task.Description} executing ======", ConsoleColor.DarkCyan))
             .WithTaskExecuted(task => ConsoleHelper.WriteLineWithColor($@"===== Task {task.Name} {task.Description} executed ======", ConsoleColor.DarkGreen))
