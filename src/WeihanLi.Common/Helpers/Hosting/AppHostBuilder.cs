@@ -52,9 +52,7 @@ public sealed class AppHostBuilder : IAppHostBuilder
             throw new InvalidOperationException("The AppHost had been created");
         }
         _hostBuilt = true;
-#if NET
         _serviceCollection.MakeReadOnly();
-#endif
         var services = Services.BuildServiceProvider();
         return new AppHost(services, Configuration);
     }

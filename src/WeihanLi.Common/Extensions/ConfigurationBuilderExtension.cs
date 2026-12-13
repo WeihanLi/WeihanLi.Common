@@ -1,6 +1,7 @@
 ﻿// Copyright (c) Weihan Li. All rights reserved.
 // Licensed under the Apache license.
 
+using Microsoft.Extensions.Primitives;
 using WeihanLi.Common;
 using WeihanLi.Common.Helpers;
 
@@ -130,10 +131,11 @@ public static class ConfigurationBuilderExtension
         }
     }
 
-    private sealed class DotEnvConfigurationProvider : ConfigurationProvider, IDisposable
+    private sealed class DotEnvConfigurationProvider : IConfigurationProvider, IDisposable
     {
         private readonly DotEnvConfigurationSource _source;
-        private readonly object _reloadLock = new();
+        private readonly Lock _reloadLock = new();
+        private CancellationTokenSource _reloadTokenSource = new();
         private FileSystemWatcher? _watcher;
         private Timer? _reloadTimer;
 
@@ -142,7 +144,9 @@ public static class ConfigurationBuilderExtension
             _source = source;
         }
 
-        public override void Load()
+        public Dictionary<string, string?> Data { get; set; } = new(StringComparer.OrdinalIgnoreCase);
+
+        public void Load()
         {
             Load(reload: false);
 
@@ -161,7 +165,6 @@ public static class ConfigurationBuilderExtension
                     throw new FileNotFoundException($"The configuration file '{Path.GetFileName(_source.ResolvedPath)}' was not found and is not optional.", _source.ResolvedPath);
                 }
 
-                Data = new Dictionary<string, string?>(StringComparer.OrdinalIgnoreCase);
                 return;
             }
 
@@ -181,6 +184,50 @@ public static class ConfigurationBuilderExtension
             }
 
             Data = data;
+        }
+
+        public bool TryGet(string key, out string? value)
+        {
+            return Data.TryGetValue(key, out value);
+        }
+
+        public void Set(string key, string? value)
+        {
+            Data[key] = value;
+        }
+
+        public IChangeToken GetReloadToken()
+        {
+            return new CancellationChangeToken(_reloadTokenSource.Token);
+        }
+
+        public IEnumerable<string> GetChildKeys(IEnumerable<string> earlierKeys, string? parentPath)
+        {
+            var results = new List<string>();
+            var prefix = parentPath is null
+                ? null
+                : parentPath + ConfigurationPath.KeyDelimiter;
+
+            foreach (var key in Data.Keys)
+            {
+                var childKey = key;
+                if (prefix is not null)
+                {
+                    if (!childKey.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
+                    {
+                        continue;
+                    }
+
+                    childKey = childKey[prefix.Length..];
+                }
+
+                var delimiterIndex = childKey.IndexOf(ConfigurationPath.KeyDelimiter, StringComparison.Ordinal);
+                results.Add(delimiterIndex < 0 ? childKey : childKey[..delimiterIndex]);
+            }
+
+            results.AddRange(earlierKeys);
+            results.Sort(StringComparer.OrdinalIgnoreCase);
+            return results;
         }
 
         private void InitializeWatcher()
@@ -225,7 +272,9 @@ public static class ConfigurationBuilderExtension
                         try
                         {
                             Load(reload: true);
-                            OnReload();
+                            var previousTokenSource = Interlocked.Exchange(ref _reloadTokenSource, new CancellationTokenSource());
+                            previousTokenSource.Cancel();
+                            previousTokenSource.Dispose();
                         }
                         catch
                         {
@@ -248,6 +297,9 @@ public static class ConfigurationBuilderExtension
                     _watcher.Dispose();
                     _watcher = null;
                 }
+
+                _reloadTokenSource.Cancel();
+                _reloadTokenSource.Dispose();
             }
         }
 

@@ -7,5 +7,5 @@ namespace WeihanLi.Common.Helpers.Hosting;
 
 public sealed class AppHostBuilderSettings
 {
-    public ConfigurationManager? Configuration { get; set; }
+    public IConfigurationManager? Configuration { get; set; }
 }

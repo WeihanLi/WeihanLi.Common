@@ -38,54 +38,15 @@ public static class DependencyResolver
     public static void SetDependencyResolver(IServiceProvider serviceProvider)
     {
         Guard.NotNull(serviceProvider);
-        if (serviceProvider is ServiceProvider microServiceProvider)
-            SetDependencyResolver(new ServiceProviderDependencyResolver(microServiceProvider));
-        else
-            SetDependencyResolver(serviceProvider.GetService);
+        SetDependencyResolver(serviceProvider.GetService);
     }
 
     public static void SetDependencyResolver(Func<Type, object?> getServiceFunc) => SetDependencyResolver(getServiceFunc, serviceType => (IEnumerable<object>)Guard.NotNull(getServiceFunc(typeof(IEnumerable<>).MakeGenericType(serviceType))));
 
     public static void SetDependencyResolver(Func<Type, object?> getServiceFunc, Func<Type, IEnumerable<object>> getServicesFunc) => SetDependencyResolver(new DelegateBasedDependencyResolver(getServiceFunc, getServicesFunc));
 
-    public static void SetDependencyResolver(IServiceCollection services) => SetDependencyResolver(new ServiceProviderDependencyResolver(services.BuildServiceProvider()));
+    public static void SetDependencyResolver(IServiceCollection services) => SetDependencyResolver(services.BuildServiceProvider());
 
-    private sealed class ServiceProviderDependencyResolver(ServiceProvider serviceProvider) : IDependencyResolver
-    {
-        public object? GetService(Type serviceType)
-        {
-            return serviceProvider.GetService(serviceType);
-        }
-
-        [RequiresDynamicCode("The native code for this instantiation might not be available at runtime.")]
-        [RequiresUnreferencedCode("Unreferenced code may be used")]
-        public IEnumerable<object> GetServices(Type serviceType)
-        {
-            return serviceProvider.GetServices(serviceType);
-        }
-
-        public bool TryInvokeService<TService>(Action<TService> action)
-        {
-            Guard.NotNull(action, nameof(action));
-            using var scope = serviceProvider.CreateScope();
-            var service = scope.ServiceProvider.GetService<TService>();
-            if (service is null)
-                return false;
-            action.Invoke(service);
-            return true;
-        }
-
-        public async Task<bool> TryInvokeServiceAsync<TService>(Func<TService, Task> action)
-        {
-            Guard.NotNull(action, nameof(action));
-            await using var scope = serviceProvider.CreateAsyncScope();
-            var service = scope.ServiceProvider.GetService<TService>();
-            if (service is null)
-                return false;
-            await action.Invoke(service);
-            return true;
-        }
-    }
 
     private sealed class DefaultDependencyResolver : IDependencyResolver
     {
@@ -107,7 +68,7 @@ public static class DependencyResolver
             }
         }
 
-        public IEnumerable<object> GetServices(Type serviceType) => Enumerable.Empty<object>();
+        public IEnumerable<object> GetServices(Type serviceType) => [];
 
         public bool TryInvokeService<TService>(Action<TService>? action)
         {
@@ -134,6 +95,7 @@ public static class DependencyResolver
 
     private sealed class DelegateBasedDependencyResolver(Func<Type, object?> getService, Func<Type, IEnumerable<object>> getServices) : IDependencyResolver
     {
+        private readonly IServiceScopeFactory serviceScopeFactory = (IServiceScopeFactory)getService(typeof(IServiceScopeFactory))!;
         private readonly Func<Type, object?> _getService = Guard.NotNull(getService);
         private readonly Func<Type, IEnumerable<object>> _getServices = Guard.NotNull(getServices);
 
@@ -145,23 +107,51 @@ public static class DependencyResolver
 
         public bool TryInvokeService<TService>(Action<TService>? action)
         {
-            var svc = GetService(typeof(TService));
-            if (action != null && svc is TService service)
+            if (serviceScopeFactory is not null)
             {
-                action.Invoke(service);
-                return true;
+                using var scope = serviceScopeFactory.CreateScope();
+                var svc = scope.ServiceProvider.GetService(typeof(TService));
+                if (action != null && svc is TService service)
+                {
+                    action.Invoke(service);
+                    return true;
+                }
             }
+            else
+            {
+                var svc = GetService(typeof(TService));
+                if (action != null && svc is TService service)
+                {
+                    action.Invoke(service);
+                    return true;
+                }
+            }
+
             return false;
         }
 
         public async Task<bool> TryInvokeServiceAsync<TService>(Func<TService, Task>? action)
         {
-            var svc = GetService(typeof(TService));
-            if (action != null && svc is TService service)
+            if (serviceScopeFactory is not null)
             {
-                await action.Invoke(service);
-                return true;
+                using var scope = serviceScopeFactory.CreateScope();
+                var svc = scope.ServiceProvider.GetService(typeof(TService));
+                if (action != null && svc is TService service)
+                {
+                    await action.Invoke(service);
+                    return true;
+                }
             }
+            else
+            {
+                var svc = GetService(typeof(TService));
+                if (action != null && svc is TService service)
+                {
+                    await action.Invoke(service);
+                    return true;
+                }
+            }
+
             return false;
         }
     }
