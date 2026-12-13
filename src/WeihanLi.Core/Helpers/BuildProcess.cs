@@ -347,10 +347,10 @@ public sealed class DotNetPackageBuildProcess
                     {
                         const string GitHubActionsTestLoggerPackages = "Microsoft.Testing.Extensions.CodeCoverage,Microsoft.Testing.Extensions.GitHubActionsReport";
                         var disableGitHubActionSummaryReport = EnvHelper.BooleanVal("DISABLE_GITHUB_ACTIONS_TEST_SUMMARY");
-                        var enableGitHubReport =
+                        var enableGitHubActionsReport =
                             string.Equals(EnvHelper.Val("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase) &&
                             !disableGitHubActionSummaryReport;
-                        var reportArguments = enableGitHubReport ? " --coverage --report-github" : string.Empty;
+                        var reportArguments = enableGitHubActionsReport ? " --coverage --report-gh" : string.Empty;
 
                         foreach (var project in options.TestProjects ?? [])
                         {
