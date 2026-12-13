@@ -368,7 +368,7 @@ public sealed class DotNetPackageBuildProcess
                         foreach (var project in options.TestProjects ?? [])
                         {
                             var projectFileLines = File.ReadAllLines(project);
-                            foreach (var package in testPackages.Split(','))
+                            foreach (var package in testPackages)
                             {
                                 if (projectFileLines.All(line => !line.Contains($"\"{package}\"")))
                                 {
