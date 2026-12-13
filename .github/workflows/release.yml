@@ -9,6 +9,7 @@ jobs:
     runs-on: windows-latest
     permissions:
         id-token: write  # enable GitHub OIDC token issuance for this job
+        contents: write # enable GitHub release creation
     steps:
     - uses: actions/checkout@v7
     - name: Setup .NET SDK
