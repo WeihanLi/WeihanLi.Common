@@ -3,8 +3,6 @@
 
 #:project ./src/WeihanLi.Core/WeihanLi.Core.csproj
 
-using System;
-using System.Collections.Generic;
 using WeihanLi.Common.Helpers;
 
 var solutionPath = "./WeihanLi.Common.slnx";
@@ -22,50 +20,5 @@ await DotNetPackageBuildProcess
         options.SolutionPath = solutionPath;
         options.SrcProjects = srcProjects;
         options.TestProjects = testProjects;
-
-        options.WithTaskExecution("test", async cancellationToken =>
-        {
-            var isGitHubActions = string.Equals(
-                Environment.GetEnvironmentVariable("GITHUB_ACTIONS"),
-                "true",
-                StringComparison.OrdinalIgnoreCase);
-
-            var testArguments = new List<string>();
-            if (isGitHubActions)
-            {
-                // coverage
-                testArguments.Add("--coverage");
-                testArguments.Add("--coverage-output-format");
-                testArguments.Add("cobertura");
-                testArguments.Add("--coverage-output");
-                testArguments.Add("coverage.cobertura.xml");
-
-                // GitHub Actions report
-                testArguments.Add("--report-gh");
-                testArguments.Add("--report-gh-step-summary");
-                testArguments.Add("on");
-                testArguments.Add("--report-gh-step-summary-sections");
-                testArguments.Add("all");
-            }
-
-            foreach (var project in testProjects)
-            {
-                var arguments = $"run --project \"{project}\"";
-                if (testArguments.Count > 0)
-                {
-                    arguments += " -- " + string.Join(' ', testArguments);
-                }
-
-                var exitCode = await CommandExecutor.ExecuteAndOutputAsync(
-                    "dotnet",
-                    arguments,
-                    cancellationToken: cancellationToken);
-                if (exitCode != 0)
-                {
-                    throw new InvalidOperationException(
-                        $"Test project '{project}' failed with exit code {exitCode}.");
-                }
-            }
-        });
     })
     .ExecuteAsync(args);

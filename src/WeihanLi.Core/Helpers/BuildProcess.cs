@@ -345,21 +345,24 @@ public sealed class DotNetPackageBuildProcess
                     .WithDependency("build")
                     .WithExecution(() =>
                     {
-                        const string GitHubActionsTestLoggerPackage = "GitHubActionsTestLogger";
-                        var disableGitHubReport = EnvHelper.BooleanVal("DISABLE_GITHUB_ACTIONS_TEST_LOGGER");
+                        const string GitHubActionsTestLoggerPackages = "Microsoft.Testing.Extensions.CodeCoverage,Microsoft.Testing.Extensions.GitHubActionsReport";
+                        var disableGitHubActionSummaryReport = EnvHelper.BooleanVal("DISABLE_GITHUB_ACTIONS_TEST_SUMMARY");
                         var enableGitHubReport =
                             string.Equals(EnvHelper.Val("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase) &&
-                            !disableGitHubReport;
-                        var reportArguments = enableGitHubReport ? " --report-github" : string.Empty;
+                            !disableGitHubActionSummaryReport;
+                        var reportArguments = enableGitHubReport ? " --coverage --report-github" : string.Empty;
 
                         foreach (var project in options.TestProjects ?? [])
                         {
                             var projectFileLines = File.ReadAllLines(project);
-                            if (projectFileLines.All(line => !line.Contains($"\"{GitHubActionsTestLoggerPackage}\"")))
+                            foreach (var package in GitHubActionsTestLoggerPackages.Split(','))
                             {
-                                CommandExecutor.ExecuteCommandAndOutput(
-                                    $"dotnet package add {GitHubActionsTestLoggerPackage} --project {project}"
-                                ).EnsureSuccessExitCode();
+                                if (projectFileLines.All(line => !line.Contains($"\"{package}\"")))
+                                {
+                                    CommandExecutor.ExecuteCommandAndOutput(
+                                        $"dotnet package add {package} --project {project}"
+                                    ).EnsureSuccessExitCode();
+                                }
                             }
                             CommandExecutor.ExecuteCommandAndOutput(
                                 $"dotnet run --project {project}{reportArguments}"
