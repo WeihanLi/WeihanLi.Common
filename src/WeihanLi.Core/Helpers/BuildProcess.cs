@@ -364,7 +364,7 @@ public sealed class DotNetPackageBuildProcess
                             testPackages.Add("Microsoft.Testing.Extensions.GitHubActionsReport");
                             testArguments.Add("--report-gh");
                         }
-                        var reportArguments = string.Join(" ", testArguments);
+                        var reportArguments = testArguments.Count > 0 ? $" {string.Join(" ", testArguments)}" : string.Empty;
                         foreach (var project in options.TestProjects ?? [])
                         {
                             var projectFileLines = File.ReadAllLines(project);
