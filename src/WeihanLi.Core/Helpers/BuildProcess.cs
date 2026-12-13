@@ -345,17 +345,30 @@ public sealed class DotNetPackageBuildProcess
                     .WithDependency("build")
                     .WithExecution(() =>
                     {
-                        const string GitHubActionsTestLoggerPackages = "Microsoft.Testing.Extensions.CodeCoverage,Microsoft.Testing.Extensions.GitHubActionsReport";
                         var disableGitHubActionSummaryReport = EnvHelper.BooleanVal("DISABLE_GITHUB_ACTIONS_TEST_SUMMARY");
-                        var enableGitHubActionsReport =
-                            string.Equals(EnvHelper.Val("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase) &&
-                            !disableGitHubActionSummaryReport;
-                        var reportArguments = enableGitHubActionsReport ? " --coverage --report-gh" : string.Empty;
-
+                        var enableGitHubActionsReport = string.Equals(EnvHelper.Val("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase)
+                            && !disableGitHubActionSummaryReport;
+                        List<string> testArguments = [];
+                        List<string> testPackages = [];
+                        if (!EnvHelper.BooleanVal("DISABLE_TEST_CODE_COVERAGE"))
+                        {
+                            testPackages.Add("Microsoft.Testing.Extensions.CodeCoverage");
+                            testArguments.Add("--coverage");
+                            testArguments.Add("--coverage-output-format");
+                            testArguments.Add("cobertura");
+                            testArguments.Add("--coverage-output");
+                            testArguments.Add("coverage.cobertura.xml");
+                        }
+                        if (enableGitHubActionsReport)
+                        {
+                            testPackages.Add("Microsoft.Testing.Extensions.GitHubActionsReport");
+                            testArguments.Add("--report-gh");
+                        }
+                        var reportArguments = string.Join(" ", testArguments);
                         foreach (var project in options.TestProjects ?? [])
                         {
                             var projectFileLines = File.ReadAllLines(project);
-                            foreach (var package in GitHubActionsTestLoggerPackages.Split(','))
+                            foreach (var package in testPackages.Split(','))
                             {
                                 if (projectFileLines.All(line => !line.Contains($"\"{package}\"")))
                                 {
