@@ -345,21 +345,37 @@ public sealed class DotNetPackageBuildProcess
                     .WithDependency("build")
                     .WithExecution(() =>
                     {
-                        const string GitHubActionsTestLoggerPackage = "GitHubActionsTestLogger";
-                        var disableGitHubReport = EnvHelper.BooleanVal("DISABLE_GITHUB_ACTIONS_TEST_LOGGER");
-                        var enableGitHubReport =
-                            string.Equals(EnvHelper.Val("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase) &&
-                            !disableGitHubReport;
-                        var reportArguments = enableGitHubReport ? " --report-github" : string.Empty;
-
+                        var disableGitHubActionSummaryReport = EnvHelper.BooleanVal("DISABLE_GITHUB_ACTIONS_TEST_SUMMARY");
+                        var enableGitHubActionsReport = string.Equals(EnvHelper.Val("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase)
+                            && !disableGitHubActionSummaryReport;
+                        List<string> testArguments = [];
+                        List<string> testPackages = [];
+                        if (!EnvHelper.BooleanVal("DISABLE_TEST_CODE_COVERAGE"))
+                        {
+                            testPackages.Add("Microsoft.Testing.Extensions.CodeCoverage");
+                            testArguments.Add("--coverage");
+                            testArguments.Add("--coverage-output-format");
+                            testArguments.Add("cobertura");
+                            testArguments.Add("--coverage-output");
+                            testArguments.Add("coverage.cobertura.xml");
+                        }
+                        if (enableGitHubActionsReport)
+                        {
+                            testPackages.Add("Microsoft.Testing.Extensions.GitHubActionsReport");
+                            testArguments.Add("--report-gh");
+                        }
+                        var reportArguments = testArguments.Count > 0 ? $" {string.Join(" ", testArguments)}" : string.Empty;
                         foreach (var project in options.TestProjects ?? [])
                         {
                             var projectFileLines = File.ReadAllLines(project);
-                            if (projectFileLines.All(line => !line.Contains($"\"{GitHubActionsTestLoggerPackage}\"")))
+                            foreach (var package in testPackages)
                             {
-                                CommandExecutor.ExecuteCommandAndOutput(
-                                    $"dotnet package add {GitHubActionsTestLoggerPackage} --project {project}"
-                                ).EnsureSuccessExitCode();
+                                if (projectFileLines.All(line => !line.Contains($"\"{package}\"")))
+                                {
+                                    CommandExecutor.ExecuteCommandAndOutput(
+                                        $"dotnet package add {package} --project {project}"
+                                    ).EnsureSuccessExitCode();
+                                }
                             }
                             CommandExecutor.ExecuteCommandAndOutput(
                                 $"dotnet run --project {project}{reportArguments}"
