@@ -36,14 +36,12 @@ steps:
   displayName: 'dotnet info'
 
 - script: dotnet build.cs
-  displayName: 'Build Script'
-  env:
-    NuGet__ApiKey: $(nugetApiKey)
+  displayName: 'Build'
 
-# # Publish code coverage results v2
-# # Publish any of the code coverage results from a build.
-# - task: PublishCodeCoverageResults@2
-#   inputs:
-#     summaryFileLocation: "$(System.DefaultWorkingDirectory)/**/coverage.cobertura.xml" # string. Required. Path to summary files. 
-#     #pathToSources: # string. Path to Source files. 
-#     #failIfCoverageEmpty: false # boolean. Fail if code coverage results are missing. Default: false.
+# Publish code coverage results v2
+# Publish any of the code coverage results from a build.
+- task: PublishCodeCoverageResults@2
+  inputs:
+    summaryFileLocation: "$(System.DefaultWorkingDirectory)/**/coverage.cobertura.xml" # string. Required. Path to summary files. 
+    #pathToSources: # string. Path to Source files. 
+    #failIfCoverageEmpty: false # boolean. Fail if code coverage results are missing. Default: false.

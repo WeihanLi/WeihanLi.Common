@@ -15,7 +15,7 @@ string[] srcProjects = [
 string[] testProjects = [ "./test/WeihanLi.Common.Test/WeihanLi.Common.Test.csproj" ];
 
 await DotNetPackageBuildProcess
-    .Create(options => 
+    .Create(options =>
     {
         options.SolutionPath = solutionPath;
         options.SrcProjects = srcProjects;

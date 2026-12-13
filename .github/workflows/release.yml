@@ -2,27 +2,37 @@ name: Release
 on:
   workflow_dispatch:
   push:
-    branches: [ master ]
+    branches: [ master, "preview" ]
 jobs:
   build:
     name: Release
     runs-on: windows-latest
+    permissions:
+        id-token: write  # enable GitHub OIDC token issuance for this job
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - name: Setup .NET SDK
-      uses: WeihanLi/dotnet-install@v0.2.0
+      uses: WeihanLi/dotnet-install@v0.3.0
       with:
         version: |
           10.0.x
           11.0.x
-    - name: Build
-      shell: pwsh
-      run: dotnet build.cs --stable=true
     - name: Get Release Version
       shell: pwsh
       run: dotnet ./build/exportReleaseVersion.cs
+    - name: NuGet login (OIDC → temp API key)
+      uses: NuGet/login@v1
+      id: login
+      with:
+        user: 'weihanli'
+    - name: Build
+      shell: pwsh
+      run: dotnet build.cs --stable=true
+      env:
+          NuGet__ApiKey: ${{steps.login.outputs.NUGET_API_KEY}}
     - name: create release
       shell: pwsh
+      if: github.ref == 'refs/heads/master'
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: |
